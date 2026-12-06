@@ -15,4 +15,4 @@ The same four cases cover both cells. Hold Apterous fixed and read across a row 
 
 The SBML export omits both edges and preserves all ten GINsim update tables. The BBM BNET preserves the eight regulated updates and exposes `Ap` and `Ap2` as free inputs. Their GINsim basal values are 1 and 0, respectively.
 
-From the repository root, run `python3 sources/097_DROSOPHILA-WINGS-AP/check_regulations.py` with the repository requirements installed. It prints a witness for each effective edge and checks the exports across all 1,024 Boolean states.
+From the repository root, run `python3 check_ginsim.py sources/097_DROSOPHILA-WINGS-AP/source.raw.zginml --witnesses --sbml sources/097_DROSOPHILA-WINGS-AP/source.sbml`. The checker prints a witness for each effective edge and compares the original and SBML update rules symbolically.
